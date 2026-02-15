@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Glassmorphism Design</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="weather-card">
+            <!-- Header -->
+            <div class="header">
+                <h1>Weather App</h1>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" class="search-box" id="cityInput" placeholder="City Name" />
+                <button class="search-btn" id="searchBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Error Message -->
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+            <!-- Loading State -->
+            <div id="loadingState" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading weather data...</p>
+            </div>
+
+            <!-- Weather Content -->
+            <div id="weatherContent">
+                <!-- Location & Date -->
+                <div class="location-date">
+                    <div class="city-name" id="cityName">Coimbatore</div>
+                    <div class="date" id="currentDate">Saturday, February 28, 2023</div>
+                </div>
+
+                <!-- Main Weather Display -->
+                <div class="current-weather">
+                    <div class="temperature-container">
+                        <div class="temperature" id="temperature">31°</div>
+                        <div class="weather-icon" id="weatherIcon">
+                            <div class="sun-icon"></div>
+                        </div>
+                    </div>
+                    <div class="weather-description" id="weatherDesc">Clear</div>
+                    <div class="weather-details" id="weatherDetails">1% Clouds</div>
+                </div>
+
+                <!-- 5-Day Forecast -->
+                <div class="forecast-section">
+                    <div class="forecast-title">5-Day Forecast</div>
+                    <div class="forecast-container" id="forecastContainer">
+                        <!-- Forecast days will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
